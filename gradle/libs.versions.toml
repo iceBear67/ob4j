@@ -1,0 +1,8 @@
+[versions]
+jackson = "2.18.3"
+lombok = "8.12.2.1"
+java-anno = "26.0.2-1"
+
+[libraries]
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
+jb-anno = { module = "org.jetbrains:annotations", version.ref = "java-anno" }
